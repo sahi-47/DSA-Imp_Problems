@@ -25,6 +25,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0061-rotate-list) |
+| [0125-valid-palindrome](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0876-middle-of-the-linked-list) |
@@ -80,4 +81,8 @@
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0104-maximum-depth-of-binary-tree) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/sahi-47/DSA-Imp_Problems/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
